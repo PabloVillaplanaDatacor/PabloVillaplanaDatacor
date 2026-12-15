@@ -11,7 +11,11 @@
 I'm a Software Engineer at [**Datacor**](https://www.datacor.com/), based in San José, Costa Rica 🇨🇷.
 I build the software that feed mills and process manufacturers run their operations on.
 
+<a href="https://www.datacor.com/products/feed-erp"><img align="right" src="./assets/pmm-logo.svg" width="210" alt="Pennent Mill Manager — a Datacor product" /></a>
+
 Since day one at Datacor I've been working on [**Pennent Mill Manager (PMM)**](https://www.datacor.com/products/feed-erp), Datacor's feed ERP, and that's where I work today.
+
+Alongside the product, I build **AI agents with Claude** that take on the repetitive parts of our engineering work, so the team spends its time on the hard problems.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -33,6 +37,24 @@ Since day one at Datacor I've been working on [**Pennent Mill Manager (PMM)**](h
     </td>
   </tr>
 </table>
+
+### 🤖 AI engineering with Claude
+
+<p>
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-122E4F?style=for-the-badge&logo=claude&logoColor=FFC517" />
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-122E4F?style=for-the-badge&logo=anthropic&logoColor=58CDF7" />
+  <img alt="Model Context Protocol" src="https://img.shields.io/badge/MCP-122E4F?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
+  <img alt="Agent Skills" src="https://img.shields.io/badge/Agent_Skills-248DE3?style=for-the-badge" />
+</p>
+
+I use Claude every day, and I also build on top of it. Some of what I've put into production for my team:
+
+- 🔍 **Code-review agent** — runs on a schedule, reads each pull request with its ticket and the repo rules, posts findings as review threads and follows up on the author's replies.
+- 🗺️ **Ticket-planning agent** — studies the backlog, finds the code involved and drafts an implementation plan with tests, risks and open questions before work starts.
+- 🧰 **MCP servers** — tools that let Claude drive a real test environment: REST API calls, read-only SQL and server status, used to plan and run QA for a ticket.
+- 🧠 **Shared team memory** — a knowledge vault the agents read from and write to, so every review and merged change makes the next one better.
+- ⚙️ **Skills, hooks and scheduled runs** — reusable Claude Code workflows for reviewing, documenting and shipping changes, plus a desktop widget to watch the agents work and chat with them.
+- 🤝 **GitHub App bot** — reviews pull requests, proposes fixes for new issues and answers when mentioned, built on the Claude API.
 
 ### 🛠️ Tech stack
 
