@@ -11,6 +11,8 @@
 I'm a Software Engineer at [**Datacor**](https://www.datacor.com/), based in San José, Costa Rica 🇨🇷.
 I build the software that feed mills and process manufacturers run their operations on.
 
+Since day one at Datacor I've been working on [**Pennent Mill Manager (PMM)**](https://www.datacor.com/products/feed-erp), Datacor's feed ERP, and that's where I work today.
+
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ### 🏭 What I work on
