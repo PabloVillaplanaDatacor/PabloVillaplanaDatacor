@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.datacor.com/">
-    <img src="./assets/banner.svg" width="100%" alt="Pablo Villaplana — Software Engineer at Datacor" />
+    <img src="./assets/banner.svg" width="100%" alt="Pablo Villaplana — Senior Software Engineer at Datacor" />
   </a>
 </div>
 
@@ -8,7 +8,7 @@
 
 ### Hi, I'm Pablo 👋
 
-I'm a Software Engineer at [**Datacor**](https://www.datacor.com/), based in San José, Costa Rica 🇨🇷.
+I'm a Senior Software Engineer at [**Datacor**](https://www.datacor.com/), based in San José, Costa Rica 🇨🇷.
 I build the software that feed mills and process manufacturers run their operations on.
 
 <a href="https://www.datacor.com/products/feed-erp"><img align="right" src="./assets/pmm-logo.svg" width="210" alt="Pennent Mill Manager — a Datacor product" /></a>
